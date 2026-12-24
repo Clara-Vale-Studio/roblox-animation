@@ -1,6 +1,6 @@
 # Roblox Animation Skill
 
-[Directing guide](references/director.md) · [Download ZIP](https://github.com/Clara-Vale-Studio/roblox-animation/archive/refs/heads/main.zip)
+[Download the ZIP at Clara Vale Studio](https://claravale.studio/skills/roblox-animation#get-top) · [Install from GitHub](#1-install-once) · [Directing guide](references/director.md)
 
 Turn a story idea or a script into a vertical, narrated 3D short. The **Roblox Animation Skill** guides Codex, Claude Code or Google Antigravity through writing, staging, rendering and reviewing the film. Three.js builds the scenes and Remotion renders them locally. No Blender, Roblox Studio or external asset pack is required.
 
@@ -31,7 +31,10 @@ brew install node python@3.12 ffmpeg
 brew install --cask google-chrome
 ```
 
-Download and unzip the project, then open a terminal in the extracted folder. Or use Git.
+Choose one path.
+
+- **ZIP** · [Get Roblox Animation from Clara Vale Studio](https://claravale.studio/skills/roblox-animation#get-top). Enter your email, unzip the download and open a terminal in the folder containing `install.sh`. Pick one command from the table below.
+- **GitHub** · Clone this repository. The example installs for Codex. Replace the final command with your agent’s command from the table.
 
 ```bash
 git clone https://github.com/Clara-Vale-Studio/roblox-animation.git
@@ -39,7 +42,7 @@ cd roblox-animation
 bash install.sh codex
 ```
 
-If you downloaded the ZIP, run only the last line. Choose **one** installation target.
+Choose **one** installation target.
 
 | Command | What gets installed |
 | --- | --- |
@@ -79,7 +82,7 @@ cd ~/roblox-animation-studio
 
 Open `out/town.mp4`. Without a plan, the CLI uses a limited keyword-based shot picker. For precise staging, create `projects/town/plan.txt`, `cast.json` and `direction.json` before rendering. See the [shot syntax and presets](references/director.md).
 
-- **Edge TTS** sends script text to Microsoft. Defaults are `en-US-ChristopherNeural` and `+20%`. Choose a matching voice with `--voice es-ES-ElviraNeural` or `--voice pt-BR-FranciscaNeural`, or set `EDGE_VOICE` and `EDGE_RATE`. List voices with `.venv/bin/edge-tts --list-voices`.
+- **Edge TTS** sends script text to Microsoft. Defaults are `en-US-ChristopherNeural` and `+20%`.
 - **Your own recording** works with `--audio "$PWD/voice.wav"` in place of `--edge`. Local alignment may download a Whisper model on first use.
 - **Music** starts and stops with speech without fades. The piano averages 8 dB below the combined narration and effects. Use `--no-music` for voice and effects only.
 - **Audio edits** can reuse the existing picture with `--reuse --remix --overwrite` when script and timing are unchanged. This replaces the final MP4. Generate a new voice track when the script changes.

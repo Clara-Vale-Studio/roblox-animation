@@ -4,7 +4,7 @@ from pathlib import Path
 p=Path(sys.argv[1]);a=p/'audio'
 w=json.loads((a/'edge.json').read_text())['words']
 raw=(p/'script.txt').read_text().split()
-norm=lambda x:''.join(c for c in x.casefold() if c.isalnum())
+norm=lambda x:re.sub(r"[^a-z0-9]","",x.lower())
 if [norm(x) for x in raw]!=[norm(x['w']) for x in w]:
  raise SystemExit('Token mismatch. Use scripts/align.py on narration.wav before building shots.')
 with wave.open(str(a/'narration.wav')) as f:

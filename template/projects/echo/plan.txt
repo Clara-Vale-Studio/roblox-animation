@@ -1,0 +1,61 @@
+stop june worried look 12 | 4 sign
+bus driver blank look 17
+bus june dotSmile wave 10
+home june stunned recoil 8 | 4 twins
+home granny dotSmile nod 9
+home gran happyArcs wave 10
+twins scream | 4 home june hollowShock recoil 7
+home june worried look 10 | 5 run
+bus driver smug look 10
+bus driver dotSmile offer 13 ticket | 5 ticket
+bus driver angryTalk pointUp 8 | 6 clock
+bus june worried plead 9
+bus driver laugh shrugOut 7
+home june smug pointUp 9
+home june dotSmile nod 11 | 6 home june bigHappy look 6
+twins happyArcs | 2 home june stunned recoil 8
+home june smug shrugOut 9
+clock
+home june deadpan deny 7 | 2 twins
+window granny worried sob 12 | 6 window granny tear sob 7
+window granny tear pointUp 10 | 5 coat
+window granny tear look 8
+home june worried nod 7
+home granny tear hold 11 coat
+home gran dotSmile look 9 | 4 home gran blank rest 7
+home gran worried reachForward 10
+window granny tear sob 7
+home june stunned handUpQuick 8
+home june worried deny 10
+home june worried offer 11 ticket
+photo | 7 girls
+home june blank look 7
+home lucy blank look 8 | 5 home lucy bigHappy nod 6 | 8 home lucy stunned look 6
+home june stunned recoil 8
+photo | 2 stopwide
+run
+glass lucy worried knock 13 | 5 glass lucy scream knock 9
+glass lucy worried hold 11 tickets
+bus june stunned look 7
+glass lucy worried look 9 | 5 glass lucy tear sob 7
+glass lucy tear wave 10
+glass lucy tear plead 8
+clock
+bus driver blank offer 11
+bus driver smug look 7
+bus june angryFrown offer 12 pencil
+ticket | 2 cross
+bus june angryFrown deny 7
+bus june angryTalk offer 11 photo
+bus june angryTalk pointUp 8 | 6 bus driver stunned recoil 8
+bus driver smug look 9 | 5 bus driver worried recoil 7
+arrival
+bus granny tear plead 12 | 5 hug
+pair
+stop june happyArcs nod 9
+drive | 4 buswide
+girls blank
+bus driver2 worried hold 12 hat | 7 bus driver2 worried look 9
+bus driver2 worried plead 8
+fullwide
+full

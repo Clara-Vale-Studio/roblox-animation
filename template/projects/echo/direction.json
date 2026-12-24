@@ -1,0 +1,62 @@
+{
+  "title": "The Last Bus",
+  "day": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    54,
+    55,
+    56
+  ],
+  "whip": [
+    3,
+    7,
+    13,
+    19,
+    27,
+    35,
+    42,
+    47,
+    55,
+    59
+  ],
+  "shake": [],
+  "bell": [
+    12,
+    26,
+    38,
+    47
+  ],
+  "burst": [
+    6,
+    60
+  ],
+  "riser": [
+    2,
+    18,
+    28,
+    41,
+    58
+  ],
+  "knock": [
+    36
+  ],
+  "indoorInsert": [
+    9,
+    29,
+    30,
+    34
+  ],
+  "indoorGirls": [
+    30
+  ],
+  "removeCoatAfter": 22,
+  "openingBus": true,
+  "names": [
+    "Button",
+    "Lucy",
+    "June"
+  ]
+}

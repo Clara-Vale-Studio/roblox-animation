@@ -1,0 +1,134 @@
+{
+ "june": {
+  "skin": "#ffdbb4",
+  "hair": {
+   "style": "bob",
+   "color": "#70341c"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#bf1936",
+    "trim": "#ffc450"
+   },
+   "sleeves": {
+    "color": "#bf1936",
+    "length": 0.81
+   },
+   "legs": {
+    "color": "#25304a",
+    "shoes": "#291a25"
+   }
+  }
+ },
+ "granny": {
+  "skin": "#ffdbb4",
+  "hair": {
+   "style": "curly",
+   "color": "#c7aaa1"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#773679",
+    "trim": "#ffc450"
+   },
+   "sleeves": {
+    "color": "#773679",
+    "length": 0.81
+   },
+   "legs": {
+    "color": "#42304a",
+    "shoes": "#291a25"
+   }
+  }
+ },
+ "driver": {
+  "skin": "#ffdbb4",
+  "hair": {
+   "style": "beanie",
+   "color": "#18223a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#125057",
+    "trim": "#ffc450"
+   },
+   "sleeves": {
+    "color": "#125057",
+    "length": 0.81
+   },
+   "legs": {
+    "color": "#192432",
+    "shoes": "#291a25"
+   }
+  }
+ },
+ "driver2": {
+  "skin": "#ffdbb4",
+  "hair": {
+   "style": "sidePart",
+   "color": "#452d21"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#125057",
+    "trim": "#ffc450"
+   },
+   "sleeves": {
+    "color": "#125057",
+    "length": 0.81
+   },
+   "legs": {
+    "color": "#192432",
+    "shoes": "#291a25"
+   }
+  }
+ },
+ "lucy": {
+  "skin": "#ffdbb4",
+  "hair": {
+   "style": "bob",
+   "color": "#70341c"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#bf1936",
+    "trim": "#ffc450"
+   },
+   "sleeves": {
+    "color": "#bf1936",
+    "length": 0.81
+   },
+   "legs": {
+    "color": "#25304a",
+    "shoes": "#291a25"
+   }
+  }
+ },
+ "gran": {
+  "skin": "#ffdbb4",
+  "hair": {
+   "style": "curly",
+   "color": "#c7aaa1"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#773679",
+    "trim": "#ffc450"
+   },
+   "sleeves": {
+    "color": "#773679",
+    "length": 0.81
+   },
+   "legs": {
+    "color": "#42304a",
+    "shoes": "#291a25"
+   }
+  }
+ }
+}

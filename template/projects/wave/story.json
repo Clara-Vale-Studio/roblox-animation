@@ -1,0 +1,545 @@
+{
+ "names": [
+  "Nana"
+ ],
+ "sfx": [],
+ "shots": [
+  {
+   "id": "1_lamps",
+   "cue": 0,
+   "set": "fireStreet",
+   "look": "DAY_SUN",
+   "shadow": {
+    "focus": [
+     -2,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "setParams": {
+    "houses": {
+     "lit": 0.6
+    }
+   },
+   "actors": [
+    {
+     "character": "pip",
+     "pos": [
+      -3.5,
+      -2
+     ],
+     "yaw": 12,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 5,
+       "v": "worried"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.5,
+       4.4,
+       8
+      ],
+      "target": [
+       -3.5,
+       3.94,
+       -2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.5,
+       4.4,
+       4.3
+      ],
+      "target": [
+       -3.5,
+       3.94,
+       -2
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2_every_one",
+   "cue": 7,
+   "set": "fireStreet",
+   "look": "NIGHT_EMBER",
+   "shadow": {
+    "focus": [
+     -4,
+     0,
+     -30
+    ],
+    "extent": 70
+   },
+   "setParams": {
+    "houses": {
+     "lit": 0.6
+    }
+   },
+   "actors": [
+    {
+     "character": "guard",
+     "pos": [
+      -3.5,
+      -2
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 10,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 8
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.5,
+       4.4,
+       9
+      ],
+      "target": [
+       -3.5,
+       3.65,
+       -2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.5,
+       4.4,
+       7
+      ],
+      "target": [
+       -3.5,
+       3.65,
+       -2
+      ]
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "3_nana",
+   "cue": 12,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "shadow": {
+    "focus": [
+     -4,
+     3,
+     -3
+    ],
+    "extent": 26
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e6ddd2",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff0dc",
+      "intensity": 1.8,
+      "from": [
+       0.5,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "nana",
+     "pos": [
+      -4,
+      -3
+     ],
+     "yaw": 12,
+     "clips": [
+      {
+       "clip": "pointUp",
+       "word": 12
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 14,
+       "v": "angryTalk"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4,
+       4.4,
+       5.800000000000001
+      ],
+      "target": [
+       -4,
+       4,
+       -3
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4,
+       4.4,
+       3
+      ],
+      "target": [
+       -4,
+       4,
+       -3
+      ]
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": null
+   }
+  },
+  {
+   "id": "4_joking",
+   "cue": 18,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "shadow": {
+    "focus": [
+     -3.5,
+     3,
+     -5.8
+    ],
+    "extent": 26
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e6ddd2",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff0dc",
+      "intensity": 1.8,
+      "from": [
+       0.5,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "pip",
+     "pos": [
+      -3.5,
+      -5.8
+     ],
+     "yaw": -10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 22,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "word": 20
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.5,
+       4.4,
+       2.0
+      ],
+      "target": [
+       -3.5,
+       4,
+       -5.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.5,
+       4.4,
+       1.0
+      ],
+      "target": [
+       -3.5,
+       4,
+       -5.8
+      ]
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": null
+   }
+  },
+  {
+   "id": "5_went_out",
+   "cue": 23,
+   "set": "fireStreet",
+   "look": "NIGHT_EMBER",
+   "shadow": {
+    "focus": [
+     -2,
+     0,
+     -8
+    ],
+    "extent": 40
+   },
+   "setParams": {
+    "flames": false,
+    "houses": {
+     "lit": 0.05
+    }
+   },
+   "actors": [
+    {
+     "character": "pip",
+     "pos": [
+      -3.5,
+      -2
+     ],
+     "yaw": 25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 27,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 25
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.5,
+       4.4,
+       11
+      ],
+      "target": [
+       -3.5,
+       3.4,
+       -2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.5,
+       4.4,
+       8
+      ],
+      "target": [
+       -3.5,
+       3.4,
+       -2
+      ]
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "twins",
+   "cue": 28,
+   "set": "kitchen",
+   "look": "INTERIOR_NEUTRAL",
+   "shadow": {
+    "focus": [
+     -4,
+     3,
+     -3
+    ],
+    "extent": 26
+   },
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e6ddd2",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff0dc",
+      "intensity": 1.8,
+      "from": [
+       0.5,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "nana",
+     "pos": [
+      -5.55,
+      -4
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 32,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 32
+      }
+     ]
+    },
+    {
+     "character": "nana",
+     "pos": [
+      -0.4500000000000002,
+      -4
+     ],
+     "yaw": -10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 32,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 32
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3,
+       4.4,
+       14
+      ],
+      "target": [
+       -3,
+       3.5,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3,
+       4.4,
+       10.8
+      ],
+      "target": [
+       -3,
+       3.5,
+       -4
+      ]
+     }
+    ]
+   },
+   "setParams": {
+    "chairs": [],
+    "table": null
+   }
+  }
+ ],
+ "width": 540,
+ "height": 960,
+ "endHoldFrames": 17
+}

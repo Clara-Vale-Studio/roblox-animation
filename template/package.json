@@ -1,8 +1,8 @@
 {
-  "name": "blocky-story-video",
-  "version": "1.0.0",
+  "name": "roblox-animation",
+  "version": "2.4.0",
   "private": true,
-  "description": "Blocky-avatar story shorts rendered entirely in code (Three.js + Remotion).",
+  "description": "Roblox-style story shorts rendered entirely in code (Three.js + Remotion).",
   "scripts": {
     "typecheck": "tsc --noEmit"
   },

@@ -9,10 +9,10 @@ from faster_whisper import WhisperModel
 wav, script_path, out = sys.argv[1:4]
 raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", wav, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True, check=True).stdout
 audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
-segs, _ = WhisperModel(__import__("os").environ.get("WHISPER_MODEL","small"), device="cpu", compute_type="int8").transcribe(audio, word_timestamps=True, vad_filter=False, language="en")
+segs, _ = WhisperModel(__import__("os").environ.get("WHISPER_MODEL","small"), device="cpu", compute_type="int8").transcribe(audio, word_timestamps=True, vad_filter=False, language=None)
 heard = [w for s in segs for w in s.words]
-norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower().replace("’", "'"))
-script = [w for w in open(script_path, encoding="utf-8").read().split() if norm(w)]
+norm = lambda s: re.sub(r"[^\w']", "", s.lower().replace("’", "'"))
+script = [w for w in open(script_path, encoding="utf-8").read().split() if w.strip()]
 a, b = [norm(w) for w in script], [norm(w.word) for w in heard]
 times = [None] * len(script)
 for tag, i0, i1, j0, j1 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():

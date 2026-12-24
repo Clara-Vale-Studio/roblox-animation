@@ -9,12 +9,16 @@ source=ap.add_mutually_exclusive_group(required=True)
 source.add_argument('--edge',action='store_true',help='Send the script text to Microsoft Edge TTS')
 source.add_argument('--audio',type=Path,help='Use an existing spoken recording, aligned locally')
 source.add_argument('--reuse',action='store_true',help='Use already timed voice.wav and words.json')
+ap.add_argument('--voice',help='Edge voice for this script')
 ap.add_argument('--prepare-only',action='store_true')
 ap.add_argument('--custom-shots',action='store_true',help='Use the existing story.json verbatim')
 ap.add_argument('--overwrite',action='store_true')
 ap.add_argument('--no-music',action='store_true',help='Keep only voice and effects')
 ap.add_argument('--remix',action='store_true',help='Reuse the existing picture after audio-only edits')
 args=ap.parse_args()
+if args.voice:
+ if not args.edge:ap.error('--voice requires --edge')
+ os.environ['EDGE_VOICE']=args.voice
 if not re.fullmatch('[A-Za-z0-9][A-Za-z0-9_-]*',args.slug):ap.error('Use letters, numbers, hyphens or underscores')
 p=Path('projects')/args.slug
 video=Path('out')/(args.slug+'.mp4')

@@ -14,7 +14,7 @@ ffmpeg -v error -y -i "out/$1-picture.mp4" -i "$p/audio/mix.wav" -map 0:v -map 1
 if [[ "${2:-piano}" = dry ]]; then
   mv "$dry" "out/$1.mp4"
 else
-  .venv/bin/python scripts/underscore.py "$dry" music/last-bus.wav "$work/final.mp4" --voice "$p/audio/voice.wav"
+  .venv/bin/python scripts/underscore.py "$dry" music/last-bus.flac "$work/final.mp4" --voice "$p/audio/voice.wav"
   mv "$work/final.mp4" "out/$1.mp4"
   unlink "$dry"
 fi

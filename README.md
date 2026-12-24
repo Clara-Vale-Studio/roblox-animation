@@ -1,8 +1,8 @@
-# Roblox Animation
+# Roblox Animation Skill
 
-[简体中文安装指南](README.zh-CN.md) · [Directing guide](references/director.md) · [Download ZIP](https://github.com/Clara-Vale-Studio/roblox-animation/archive/refs/heads/main.zip)
+[Directing guide](references/director.md) · [Download ZIP](https://github.com/Clara-Vale-Studio/roblox-animation/archive/refs/heads/main.zip)
 
-Turn a story idea or an English script into a vertical, narrated 3D short. The **blocky-3d-story-video** skill guides Codex or Claude Code through writing, staging, rendering and reviewing the film. Three.js builds the scenes and Remotion renders them locally. No Blender, Roblox Studio or external asset pack is required.
+Turn a story idea or a script into a vertical, narrated 3D short. The **Roblox Animation Skill** guides Codex, Claude Code or Google Antigravity through writing, staging, rendering and reviewing the film. Three.js builds the scenes and Remotion renders them locally. No Blender, Roblox Studio or external asset pack is required.
 
 <p align="center">
   <img src="docs/shot-2.jpg" width="23%" alt="The no-waving rule">
@@ -43,17 +43,18 @@ If you downloaded the ZIP, run only the last line. Choose **one** installation t
 
 | Command | What gets installed |
 | --- | --- |
-| `bash install.sh codex` | Studio and skill in `~/.agents/skills/blocky-3d-story-video` |
-| `bash install.sh claude` | Studio and skill in `~/.claude/skills/blocky-3d-story-video` |
-| `bash install.sh both` | Studio and both skill copies |
+| `bash install.sh codex` | Studio and skill in `~/.agents/skills/roblox-animation` |
+| `bash install.sh claude` | Studio and skill in `~/.claude/skills/roblox-animation` |
+| `bash install.sh both` | Studio with Codex and Claude Code |
+| `bash install.sh antigravity` | Open the studio folder in Google Antigravity. Its workspace skill lives in `.agents/skills/roblox-animation`. |
 | `bash install.sh studio` | Studio alone for the CLI or another agent that can read [SKILL.md](SKILL.md) |
 
-The installer creates **~/blocky-studio**, installs local Python and Node dependencies and checks TypeScript. Existing installations are protected. To choose a new workspace, pass its path as a second argument, for example `bash install.sh studio "$HOME/another-studio"`. Keep your work in the studio so it stays separate from the template.
+The installer creates **~/roblox-animation-studio**, installs local Python and Node dependencies and checks TypeScript. Existing installations are protected. To choose a new workspace, pass its path as a second argument, for example `bash install.sh studio "$HOME/another-studio"`. Keep your work in the studio so it stays separate from the template.
 
 ## 2. Render the included film
 
 ```bash
-cd ~/blocky-studio
+cd ~/roblox-animation-studio
 .venv/bin/python scripts/produce.py echo --reuse
 ```
 
@@ -61,24 +62,24 @@ Open **out/echo.mp4**. The intermediate `echo-picture.mp4` is silent. For a quic
 
 ## 3. Make your own film
 
-Start a new Codex or Claude Code session in the studio. Paste this prompt.
+Start a new Codex, Claude Code or Google Antigravity session in the studio. Paste this prompt.
 
-> Use blocky-3d-story-video to create a 45-second English mystery. Every night the town clock skips one minute. Tonight a girl sees her missing brother in that minute. Write an original ending, direct each shot, keep the cast consistent, use Microsoft Edge TTS, add word captions and quiet piano, render the MP4, and check the finished video.
+> Use roblox-animation to create a 45-second mystery. Every night the town clock skips one minute. Tonight a girl sees her missing brother in that minute. Write an original ending, direct each shot, keep the cast consistent, use Microsoft Edge TTS, add word captions and quiet piano, render the MP4, and check the finished video.
 
-The agent writes the story and shot plan. For an existing script, attach the text and ask the agent to preserve it. The current voice alignment and captions target English. The agent can extend the [scene library](references/extending.md) for a new setting.
+The agent writes the story and shot plan. For an existing script, attach the text and ask the agent to preserve it. The agent can extend the [scene library](references/extending.md) for a new setting.
 
 ### Command line
 
-Save an English script as `story.txt` in the studio, one story beat per line. Pick a new project name for each run.
+Save a script as `story.txt` in the studio, one story beat per line. Pick a new project name for each run.
 
 ```bash
-cd ~/blocky-studio
+cd ~/roblox-animation-studio
 .venv/bin/python scripts/produce.py town --script "$PWD/story.txt" --edge
 ```
 
 Open `out/town.mp4`. Without a plan, the CLI uses a limited keyword-based shot picker. For precise staging, create `projects/town/plan.txt`, `cast.json` and `direction.json` before rendering. See the [shot syntax and presets](references/director.md).
 
-- **Edge TTS** sends script text to Microsoft. Defaults are `en-US-ChristopherNeural` and `+20%`. Set `EDGE_VOICE` and `EDGE_RATE` to change them.
+- **Edge TTS** sends script text to Microsoft. Defaults are `en-US-ChristopherNeural` and `+20%`. Choose a matching voice with `--voice es-ES-ElviraNeural` or `--voice pt-BR-FranciscaNeural`, or set `EDGE_VOICE` and `EDGE_RATE`. List voices with `.venv/bin/edge-tts --list-voices`.
 - **Your own recording** works with `--audio "$PWD/voice.wav"` in place of `--edge`. Local alignment may download a Whisper model on first use.
 - **Music** starts and stops with speech without fades. The piano averages 8 dB below the combined narration and effects. Use `--no-music` for voice and effects only.
 - **Audio edits** can reuse the existing picture with `--reuse --remix --overwrite` when script and timing are unchanged. This replaces the final MP4. Generate a new voice track when the script changes.
